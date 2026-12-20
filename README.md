@@ -1,7 +1,7 @@
-<div style="display: flex; flex-direction: column; justify-content: center; align-items: center; min-height: 100vh; margin: 0; text-align: center;">
-  <img src="Resources/AppIcon/appicon_round.2.svg" alt="ZStop icon" />
-  <h1 style="margin-top: 12px;">Z Stop</h1>
-</div>
+<h1 align="center">
+  <img src="Resources/AppIcon/appicon_round.2.svg" alt="ZStop icon" align="bottom" />
+  Z Stop
+</h1>
 
 A simple stopwatch for Wear OS smartwatches, built with .NET MAUI.
 
