@@ -1,6 +1,6 @@
 <h1 align="center">
   <img src="Resources/AppIcon/appicon_round.2.svg" alt="ZStop icon" align="bottom" />
-  Z Stop
+  <br />Z Stop
 </h1>
 
 A simple stopwatch for Wear OS smartwatches, built with .NET MAUI.
