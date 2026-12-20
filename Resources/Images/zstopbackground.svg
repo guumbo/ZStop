@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="450" viewBox="0 0 450 450" role="img" aria-label="zstop background - Blank Dark Crimson Octagonal Watch App Background">
+  <title>zstop background</title>
+  <desc>3D beveled dark ruby octagonal stop frame with a solid, flat uniform dark crimson-maroon interior (#38070C) and no center symbol or gradient, formatted for a Galaxy Watch 4 app background.</desc>
+  <defs>
+    <filter id="buttonShadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000000" flood-opacity="0.75"/>
+    </filter>
+
+    <linearGradient id="outerRimGrad" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#8E1622"/>
+      <stop offset="22%" stop-color="#3B040A"/>
+      <stop offset="50%" stop-color="#6B0C16"/>
+      <stop offset="78%" stop-color="#240205"/>
+      <stop offset="100%" stop-color="#580911"/>
+    </linearGradient>
+
+    <linearGradient id="chamferHighlight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C93B49"/>
+      <stop offset="35%" stop-color="#4A060D"/>
+      <stop offset="65%" stop-color="#9E1B28"/>
+      <stop offset="100%" stop-color="#1F0104"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Centered blank octagonal background frame (396px diameter inside 450x450 Wear OS circular screen) -->
+  <g id="zstop-background-frame" transform="translate(225.0,225.0) scale(1.4559) translate(-225.0,-225.0)" filter="url(#buttonShadow)">
+    <path d="M 350.65,263.04 Q 350.65,277.04 340.75,286.94 L 286.94,340.75 Q 277.04,350.65 263.04,350.65 L 186.96,350.65 Q 172.96,350.65 163.06,340.75 L 109.25,286.94 Q 99.35,277.04 99.35,263.04 L 99.35,186.96 Q 99.35,172.96 109.25,163.06 L 163.06,109.25 Q 172.96,99.35 186.96,99.35 L 263.04,99.35 Q 277.04,99.35 286.94,109.25 L 340.75,163.06 Q 350.65,172.96 350.65,186.96 Z" fill="url(#outerRimGrad)" stroke="#1E0104" stroke-width="1.5"/>
+    <path d="M 344.18,262.37 Q 344.18,274.37 335.70,282.85 L 282.85,335.70 Q 274.37,344.18 262.37,344.18 L 187.63,344.18 Q 175.63,344.18 167.15,335.70 L 114.30,282.85 Q 105.82,274.37 105.82,262.37 L 105.82,187.63 Q 105.82,175.63 114.30,167.15 L 167.15,114.30 Q 175.63,105.82 187.63,105.82 L 262.37,105.82 Q 274.37,105.82 282.85,114.30 L 335.70,167.15 Q 344.18,175.63 344.18,187.63 Z" fill="none" stroke="url(#chamferHighlight)" stroke-width="2.2"/>
+    <path d="M 337.71,261.69 Q 337.71,271.69 330.64,278.76 L 278.76,330.64 Q 271.69,337.71 261.69,337.71 L 188.31,337.71 Q 178.31,337.71 171.24,330.64 L 119.36,278.76 Q 112.29,271.69 112.29,261.69 L 112.29,188.31 Q 112.29,178.31 119.36,171.24 L 171.24,119.36 Q 178.31,112.29 188.31,112.29 L 261.69,112.29 Q 271.69,112.29 278.76,119.36 L 330.64,171.24 Q 337.71,178.31 337.71,188.31 Z" fill="#1C0103"/>
+    <path d="M 330.78,260.32 Q 330.78,268.82 324.77,274.83 L 274.83,324.77 Q 268.82,330.78 260.32,330.78 L 189.68,330.78 Q 181.18,330.78 175.17,324.77 L 125.23,274.83 Q 119.22,268.82 119.22,260.32 L 119.22,189.68 Q 119.22,181.18 125.23,175.17 L 175.17,125.23 Q 181.18,119.22 189.68,119.22 L 260.32,119.22 Q 268.82,119.22 274.83,125.23 L 324.77,175.17 Q 330.78,181.18 330.78,189.68 Z" fill="none" stroke="#F4F4F6" stroke-width="2.4"/>
+    <!-- Solid uniform dark crimson-maroon interior with zero gradient -->
+    <path d="M 327.09,259.79 Q 327.09,267.29 321.79,272.59 L 272.59,321.79 Q 267.29,327.09 259.79,327.09 L 190.21,327.09 Q 182.71,327.09 177.41,321.79 L 128.21,272.59 Q 122.91,267.29 122.91,259.79 L 122.91,190.21 Q 122.91,182.71 128.21,177.41 L 177.41,128.21 Q 182.71,122.91 190.21,122.91 L 259.79,122.91 Q 267.29,122.91 272.59,128.21 L 321.79,177.41 Q 327.09,182.71 327.09,190.21 Z" fill="#38070C"/>
+  </g>
+</svg>

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="450" viewBox="0 0 450 450" role="img" aria-label="Zedd Stop Button Emblem with Chiseled Square Stop Symbol">
+  <title>zstopstop - Chiseled Square Stop Button Emblem</title>
+  <desc>3D beveled dark crimson octagonal stop button with a centered chiseled white-to-charcoal pyramidal square stop symbol.</desc>
+  <defs>
+    <filter id="buttonShadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000000" flood-opacity="0.75"/>
+    </filter>
+    <filter id="sqShadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#000000" flood-opacity="0.85"/>
+    </filter>
+
+    <linearGradient id="outerRimGrad" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#8E1622"/>
+      <stop offset="22%" stop-color="#3B040A"/>
+      <stop offset="50%" stop-color="#6B0C16"/>
+      <stop offset="78%" stop-color="#240205"/>
+      <stop offset="100%" stop-color="#580911"/>
+    </linearGradient>
+
+    <linearGradient id="chamferHighlight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C93B49"/>
+      <stop offset="35%" stop-color="#4A060D"/>
+      <stop offset="65%" stop-color="#9E1B28"/>
+      <stop offset="100%" stop-color="#1F0104"/>
+    </linearGradient>
+
+    <radialGradient id="innerRedRadial" cx="50%" cy="50%" r="52%" fx="50%" fy="50%">
+      <stop offset="0%" stop-color="#9A0B14"/>
+      <stop offset="48%" stop-color="#6A040B"/>
+      <stop offset="82%" stop-color="#330104"/>
+      <stop offset="100%" stop-color="#160002"/>
+    </radialGradient>
+
+    <radialGradient id="innerVignette" cx="50%" cy="50%" r="50%">
+      <stop offset="76%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.65"/>
+    </radialGradient>
+
+    <!-- Outer beveled frame gradients -->
+    <linearGradient id="sqFrameTop" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#D4D7DC"/>
+    </linearGradient>
+    <linearGradient id="sqFrameLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F2F4F7"/>
+      <stop offset="100%" stop-color="#AEB3BB"/>
+    </linearGradient>
+    <linearGradient id="sqFrameRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9CA1A9"/>
+      <stop offset="100%" stop-color="#494D54"/>
+    </linearGradient>
+    <linearGradient id="sqFrameBottom" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#878C94"/>
+      <stop offset="100%" stop-color="#2B2E33"/>
+    </linearGradient>
+
+    <!-- Inner chiseled pyramidal square facets -->
+    <linearGradient id="sqInnerTop" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#8A8F97"/>
+      <stop offset="65%" stop-color="#B9BEC5"/>
+      <stop offset="100%" stop-color="#E4E7EB"/>
+    </linearGradient>
+    <linearGradient id="sqInnerLeft" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#757A82"/>
+      <stop offset="60%" stop-color="#B0B5BD"/>
+      <stop offset="100%" stop-color="#ECEEF1"/>
+    </linearGradient>
+    <linearGradient id="sqInnerRight" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#D7DBE0"/>
+      <stop offset="100%" stop-color="#8E939B"/>
+    </linearGradient>
+    <linearGradient id="sqInnerBottom" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#62666E"/>
+      <stop offset="55%" stop-color="#B6BBC2"/>
+      <stop offset="100%" stop-color="#F7F8FA"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Centered octagonal emblem (272px diameter inside 450x450 viewBox) -->
+  <g id="zedd-stop-emblem" filter="url(#buttonShadow)">
+    <path d="M 350.65,263.04 Q 350.65,277.04 340.75,286.94 L 286.94,340.75 Q 277.04,350.65 263.04,350.65 L 186.96,350.65 Q 172.96,350.65 163.06,340.75 L 109.25,286.94 Q 99.35,277.04 99.35,263.04 L 99.35,186.96 Q 99.35,172.96 109.25,163.06 L 163.06,109.25 Q 172.96,99.35 186.96,99.35 L 263.04,99.35 Q 277.04,99.35 286.94,109.25 L 340.75,163.06 Q 350.65,172.96 350.65,186.96 Z" fill="url(#outerRimGrad)" stroke="#1E0104" stroke-width="1.5"/>
+    <path d="M 344.18,262.37 Q 344.18,274.37 335.70,282.85 L 282.85,335.70 Q 274.37,344.18 262.37,344.18 L 187.63,344.18 Q 175.63,344.18 167.15,335.70 L 114.30,282.85 Q 105.82,274.37 105.82,262.37 L 105.82,187.63 Q 105.82,175.63 114.30,167.15 L 167.15,114.30 Q 175.63,105.82 187.63,105.82 L 262.37,105.82 Q 274.37,105.82 282.85,114.30 L 335.70,167.15 Q 344.18,175.63 344.18,187.63 Z" fill="none" stroke="url(#chamferHighlight)" stroke-width="2.2"/>
+    <path d="M 337.71,261.69 Q 337.71,271.69 330.64,278.76 L 278.76,330.64 Q 271.69,337.71 261.69,337.71 L 188.31,337.71 Q 178.31,337.71 171.24,330.64 L 119.36,278.76 Q 112.29,271.69 112.29,261.69 L 112.29,188.31 Q 112.29,178.31 119.36,171.24 L 171.24,119.36 Q 178.31,112.29 188.31,112.29 L 261.69,112.29 Q 271.69,112.29 278.76,119.36 L 330.64,171.24 Q 337.71,178.31 337.71,188.31 Z" fill="#1C0103"/>
+    <path d="M 330.78,260.32 Q 330.78,268.82 324.77,274.83 L 274.83,324.77 Q 268.82,330.78 260.32,330.78 L 189.68,330.78 Q 181.18,330.78 175.17,324.77 L 125.23,274.83 Q 119.22,268.82 119.22,260.32 L 119.22,189.68 Q 119.22,181.18 125.23,175.17 L 175.17,125.23 Q 181.18,119.22 189.68,119.22 L 260.32,119.22 Q 268.82,119.22 274.83,125.23 L 324.77,175.17 Q 330.78,181.18 330.78,189.68 Z" fill="none" stroke="#F4F4F6" stroke-width="2.4"/>
+    <path d="M 327.09,259.79 Q 327.09,267.29 321.79,272.59 L 272.59,321.79 Q 267.29,327.09 259.79,327.09 L 190.21,327.09 Q 182.71,327.09 177.41,321.79 L 128.21,272.59 Q 122.91,267.29 122.91,259.79 L 122.91,190.21 Q 122.91,182.71 128.21,177.41 L 177.41,128.21 Q 182.71,122.91 190.21,122.91 L 259.79,122.91 Q 267.29,122.91 272.59,128.21 L 321.79,177.41 Q 327.09,182.71 327.09,190.21 Z" fill="url(#innerRedRadial)"/>
+    <path d="M 327.09,259.79 Q 327.09,267.29 321.79,272.59 L 272.59,321.79 Q 267.29,327.09 259.79,327.09 L 190.21,327.09 Q 182.71,327.09 177.41,321.79 L 128.21,272.59 Q 122.91,267.29 122.91,259.79 L 122.91,190.21 Q 122.91,182.71 128.21,177.41 L 177.41,128.21 Q 182.71,122.91 190.21,122.91 L 259.79,122.91 Q 267.29,122.91 272.59,128.21 L 321.79,177.41 Q 327.09,182.71 327.09,190.21 Z" fill="url(#innerVignette)"/>
+  </g>
+
+  <!-- Chiseled V-cut pyramidal square stop symbol -->
+  <g id="chiseled-square" filter="url(#sqShadow)" stroke-linejoin="miter">
+    <path d="M 168,168 L 282,168 L 272,178 L 178,178 Z" fill="url(#sqFrameTop)"/>
+    <path d="M 168,168 L 178,178 L 178,272 L 168,282 Z" fill="url(#sqFrameLeft)"/>
+    <path d="M 282,168 L 282,282 L 272,272 L 272,178 Z" fill="url(#sqFrameRight)"/>
+    <path d="M 178,272 L 272,272 L 282,282 L 168,282 Z" fill="url(#sqFrameBottom)"/>
+    <path d="M 178,178 L 272,178 L 225,225 Z" fill="url(#sqInnerTop)"/>
+    <path d="M 178,178 L 225,225 L 178,272 Z" fill="url(#sqInnerLeft)"/>
+    <path d="M 272,178 L 272,272 L 225,225 Z" fill="url(#sqInnerRight)"/>
+    <path d="M 178,272 L 225,225 L 272,272 Z" fill="url(#sqInnerBottom)"/>
+  </g>
+</svg>
