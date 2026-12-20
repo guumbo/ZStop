@@ -1,8 +1,7 @@
-<p align="center">
-  <img src="Resources/AppIcon/appiconfg.svg" alt="ZStop icon" width="128" />
-</p>
-
-# ZStop
+<h1 align="center">
+  <img src="Resources/AppIcon/appiconfg.svg" alt="ZStop icon" height="48" />
+  ZStop
+</h1>
 
 A simple stopwatch for Wear OS smartwatches, built with .NET MAUI.
 
