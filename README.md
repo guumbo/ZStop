@@ -10,6 +10,25 @@ A simple stopwatch for Wear OS smartwatches, built with .NET MAUI.
 - If Android closes the app while the timer is running, reopening it restores the timer and keeps counting from the original start time.
 - Works with voice assistants that can open apps by name (for example, "Open ZStop" on Samsung Galaxy Watch with Bixby).
 
+## Install on your watch
+
+Signed APKs are published on the [Releases](https://github.com/guumbo/ZStop/releases) page.
+
+1. On the watch, open **Settings > About watch > Software information** and tap the build number seven times to enable Developer options.
+2. Go to **Settings > Developer options** and turn on **ADB debugging** and **Wireless debugging**.
+3. On your computer, install [Android platform-tools](https://developer.android.com/tools/releases/platform-tools) (`adb`).
+4. Pair and connect to the watch using the IP address and port shown under Wireless debugging (pairing code required the first time):
+   ```
+   adb pair <watch-ip>:<pairing-port>
+   adb connect <watch-ip>:<debug-port>
+   ```
+5. Download `ZStop.apk` from the latest release and install it:
+   ```
+   adb install -r ZStop.apk
+   ```
+
+The watch needs to be on the same Wi-Fi network as your computer.
+
 ## Requirements
 
 - [.NET 10 SDK](https://dotnet.microsoft.com/download)
