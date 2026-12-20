@@ -80,7 +80,7 @@
             UpdateDisplay();
         }
 
-        private void OnTimerTick(object? sender, EventArgs e)
+        private void OnTimerTick(object sender, EventArgs e)
         {
             UpdateDisplay();
         }
