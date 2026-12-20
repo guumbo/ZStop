@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="Resources/AppIcon/appiconfg.svg" alt="ZStop icon" height="64" style="vertical-align: middle;" />
+  <img src="Resources/AppIcon/appiconfg.svg" alt="ZStop icon" height="64" align="bottom" />
   ZStop
 </h1>
 
